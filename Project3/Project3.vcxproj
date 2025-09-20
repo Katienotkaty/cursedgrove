@@ -142,9 +142,6 @@
     <ClInclude Include="LavaLizard.h" />
     <ClInclude Include="WaterOtter.h" />
   </ItemGroup>
-  <ItemGroup>
-    <Text Include="oldsavefile.txt" />
-  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>
